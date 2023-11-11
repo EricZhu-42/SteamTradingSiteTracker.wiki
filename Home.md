@@ -18,7 +18,7 @@ This project aims to provide an instant and convenient solution for exchanging S
 
 This project primarily consists of the following components:
 
-- 🎮 [The SteamTradingSiteTracker Website](https://www.iflow.work/en): The project's central website, providing real-time exchange ratios, market analysis, and other valuable information.
+- 🎮 [SteamTradingSiteTracker Website](https://www.iflow.work/en): The project's central website, providing real-time exchange ratios, market analysis, and other valuable information.
 
 - 💻 [SteamTradingSiteTracker](https://github.com/EricZhu-42/SteamTradingSiteTracker): A code repository offering the open-source backend code for the main website, enabling the development of new features and gathering feedback.
 
@@ -54,19 +54,19 @@ Personally, I prefer using the former method, where most of the time is spent wa
 
 - For in-game items on BUFF with a recent transaction price greater than 8 CNY (typically purchased individually):
 
-- Optimal-Sell Ratio: Buy at the trading site's lowest selling price and sell at the Steam Market's lowest WTS price.
+- **Optimal-Sell Ratio**: Buy at the trading site's lowest selling price and sell at the Steam Market's lowest WTS price.
 
-- Optimal-Buy Ratio: Buy at the trading site's lowest selling price and sell at the Steam Market's highest WTB price.
+- **Optimal-Buy Ratio**: Buy at the trading site's lowest selling price and sell at the Steam Market's highest WTB price.
 
-- Stable-Buy Ratio: Buy at the average price of the lowest 3 prices from sellers on the trading site and sell at the third-highest WTB price on the Steam Market.
+- **Stable-Buy Ratio**: Buy at the average price of the lowest 3 prices from sellers on the trading site and sell at the third-highest WTB price on the Steam Market.
 
 For in-game items on BUFF with a recent transaction price less than or equal to 8 CNY (typically purchased in bulk):
 
-- Optimal-Sell Ratio: Buy at the average price of the lowest 10 prices and sell at the Steam Market's lowest WTS price.
+- **Optimal-Sell Ratio**: Buy at the average price of the lowest 10 prices and sell at the Steam Market's lowest WTS price.
 
-- Optimal-Buy Ratio: Buy at the average price of the lowest 10 prices and sell at the Steam Market's highest WTB price.
+- **Optimal-Buy Ratio**: Buy at the average price of the lowest 10 prices and sell at the Steam Market's highest WTB price.
 
-- Stable-Buy Ratio: Buy at the average price of the lowest 10 prices and sell at the third-highest WTB price on the Steam Market.
+- **Stable-Buy Ratio**: Buy at the average price of the lowest 10 prices and sell at the third-highest WTB price on the Steam Market.
 
 Clicking on an item in the website table provides detailed price information about that item. It is advisable to verify that the platform selling price and Steam Market selling price match the details before placing an order.
 
