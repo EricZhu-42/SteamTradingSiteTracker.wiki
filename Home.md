@@ -14,6 +14,8 @@ This project aims to provide an instant and convenient solution for exchanging S
 
 # Project Structure
 
+![Project Framework](https://raw.githubusercontent.com/EricZhu-42/SteamTradingSiteTracker/main/framework.png)
+
 This project primarily consists of the following components:
 
 - 🎮 [The SteamTradingSiteTracker Website](https://www.iflow.work/en): The project's central website, providing real-time exchange ratios, market analysis, and other valuable information.
@@ -71,6 +73,9 @@ Clicking on an item in the website table provides detailed price information abo
 ***
 
 # Market Analysis
+
+![Market Analysis](https://raw.githubusercontent.com/EricZhu-42/SteamTradingSiteTracker/main/market_analysis.png)
+
 To gain a better understanding of the profit potential of this technique, we have introduced the "Exchange Index" as a quantitative indicator reflecting its profitability within a specific time frame.
 
 In general, the lower the Exchange Index, the higher the profitability of "Selling Knives" at that time. The "Market Analysis" section in the top-left corner of the site displays the performance of the Exchange Index over a particular time period. By clicking the "[Show detailed analysis](https://www.iflow.work/analysis)" button, you can access a comprehensive historical overview of the Exchange Index.
