@@ -2,6 +2,8 @@
 
 > **TL;DR: We buy & sell CSGO/DOTA2 skins to get discounted Steam Wallet Balance**
 
+> Our [Data API Service](https://flowus.cn/share/6fbcab3d-4e7b-42c5-9a8c-918f9ce90b5e) (Currently only with Chinese documentation)
+
 "Selling Knives" (挂刀) refers to the technique of buying in-game items from 3rd-party trading sites like [NetEase BUFF](https://buff.163.com/), [C5](https://www.c5game.com/), [IGXE](https://www.igxe.cn/), and [UUYP](https://www.youpin898.com/), and then selling them on the [Steam Market](https://steamcommunity.com/market/) to obtain a discounted Steam Wallet balance by capitalizing on price differences.
 
 As Steam imposes increasing restrictions on gift cards, "Selling Knives" has become a common method for Chinese players to acquire Steam balance due to its safety and efficiency. For players with accounts in regions such as Argentina or Turkey, where direct recharging can be inconvenient (often due to the lack of a real billing address), "Selling Knives" has become the primary means of obtaining balance.
