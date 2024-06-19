@@ -2,7 +2,7 @@
 
 > **TL;DR: We buy & sell CSGO/DOTA2 skins to get discounted Steam Wallet Balance**
 
-> This page is a bit **outdated**, unfortunately. Please refer to our [homepage](https://www.yuque.com/null_42/steam) for latest news.
+> Unfortunately, this page is a bit **outdated** as I do not have enough time to maintain dual-language documentation. Please refer to our [homepage](https://www.yuque.com/null_42/steam) for latest news.
 
 > Our [Data API Service](https://www.yuque.com/null_42/steam/glmytl66g4l4sufg) (Currently only with Chinese documentation)
 
